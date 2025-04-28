@@ -1,0 +1,2 @@
+*.zip filter=lfs diff=lfs merge=lfs -text
+.terraform/providers/registry.terraform.io/hashicorp/aws/2.24.0/linux_amd64/terraform-provider-aws_v2.24.0_x4 filter=lfs diff=lfs merge=lfs -text
