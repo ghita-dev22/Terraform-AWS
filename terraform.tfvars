@@ -11,7 +11,7 @@ db_password = "insecurepassword" # Placeholder requis par l'ancien provider
 # EC2 configuration (AMI et Key Pair sont gérés automatiquement)
 
 # Domain configuration
-domain_name = "gsreforge.com"
+domain_name = "soscreatech.com"
 create_route53_record = true
 
 # SSH Public Key provided by the user
